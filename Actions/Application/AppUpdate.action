@@ -1,0 +1,8 @@
+{
+    "_Type": "Action.Type.ApplicationUpdate",
+    "ActionResult": {
+        "_Name": "AppUpdate"
+    },
+    "OnFailure": "/SAPMDKDeepLink/Rules/Application/AppUpdateFailure.js",
+    "OnSuccess": "/SAPMDKDeepLink/Rules/Application/AppUpdateSuccess.js"
+}
